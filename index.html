@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple minimal e-commerce website" />
+    <title>ShopEase | Online Store</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+    <header class="site-header">
+      <div class="header-content">
+        <a class="logo" href="#home">ShopEase</a>
+
+        <!-- Navigation Bar -->
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#men">Men</a></li>
+            <li><a href="#women">Women</a></li>
+          </ul>
+        </nav>
+
+        <!-- Search Form -->
+        <form class="search-form" action="#">
+          <label for="search">Search</label>
+          <input
+            type="search"
+            id="search"
+            name="search"
+            placeholder="Search products"
+          />
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </header>
+
+    <!-- MAIN SECTION -->
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">THE EVERYDAY COLLECTION</p>
+
+          <h1>Find Your Next Favourite.</h1>
+
+          <p>Simple styles, thoughtful details and everyday essentials.</p>
+
+          <a class="primary-link" href="#trending"> Explore Collection </a>
+        </div>
+      </section>
+
+      <!-- TRENDING PRODUCTS SECTION -->
+      <section class="product-section" id="trending">
+        <div class="section-heading">
+          <p class="eyebrow">POPULAR RIGHT NOW</p>
+
+          <h2>Trending Products</h2>
+
+          <p>Discover a few favourites selected for this week.</p>
+        </div>
+
+        <div class="product-list">
+          <!-- PRODUCT 1 -->
+          <article class="product-card">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700"
+                alt="Red athletic sneaker"
+              />
+              <figcaption>Everyday Comfort</figcaption>
+            </figure>
+
+            <h3>Classic Runner</h3>
+
+            <p>A lightweight shoe for everyday movement.</p>
+
+            <p class="price">₹2,499</p>
+
+            <a class="product-link" href="#contact"> View Product </a>
+          </article>
+
+          <!-- PRODUCT 2 -->
+          <article class="product-card">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
+                alt="Minimal wrist watch"
+              />
+              <figcaption>Minimal Design</figcaption>
+            </figure>
+
+            <h3>Everyday Watch</h3>
+
+            <p>A clean and simple design for any occasion.</p>
+
+            <p class="price">₹1,899</p>
+
+            <a class="product-link" href="#contact"> View Product </a>
+          </article>
+
+          <!-- PRODUCT 3 -->
+          <article class="product-card">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700"
+                alt="Brown fashion handbag"
+              />
+              <figcaption>Daily Essential</figcaption>
+            </figure>
+
+            <h3>City Handbag</h3>
+
+            <p>A practical bag with a timeless appearance.</p>
+
+            <p class="price">₹2,199</p>
+
+            <a class="product-link" href="#contact"> View Product </a>
+          </article>
+
+          <!-- PRODUCT 4 -->
+          <article class="product-card">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=700"
+                alt="Vintage camera"
+              />
+              <figcaption>Creative Favourite</figcaption>
+            </figure>
+
+            <h3>Instant Camera</h3>
+
+            <p>Keep your favourite moments close.</p>
+
+            <p class="price">₹4,999</p>
+
+            <a class="product-link" href="#contact"> View Product </a>
+          </article>
+
+          <!-- PRODUCT 5 -->
+          <article class="product-card">
+            <figure>
+              <img
+                src="https://images.unsplash.com/photo-1503602642458-232111445657?w=700"
+                alt="Modern wooden chair"
+              />
+              <figcaption>Made For Your Space</figcaption>
+            </figure>
+
+            <h3>Modern Chair</h3>
+
+            <p>A simple accent for a comfortable home.</p>
+
+            <p class="price">₹3,499</p>
+
+            <a class="product-link" href="#contact"> View Product </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- MEN'S COLLECTION -->
+      <section class="collection-section men-section" id="men">
+        <div class="collection-content">
+          <p class="eyebrow">NEW SEASON</p>
+
+          <h2>Men's Collection</h2>
+
+          <p>Relaxed essentials and versatile everyday styles.</p>
+
+          <a class="primary-link" href="#contact"> Explore Men's Styles </a>
+        </div>
+      </section>
+
+      <!-- WOMEN'S COLLECTION -->
+      <section class="collection-section women-section" id="women">
+        <div class="collection-content">
+          <p class="eyebrow">MADE FOR EVERY DAY</p>
+
+          <h2>Women's Collection</h2>
+
+          <p>Thoughtful pieces to make your everyday style your own.</p>
+
+          <a class="primary-link" href="#contact"> Explore Women's Styles </a>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER SECTION -->
+      <aside class="newsletter" id="contact">
+        <h2>A Little Note From Us</h2>
+
+        <p>Subscribe to hear about new arrivals and special collections.</p>
+
+        <form action="#">
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p class="form-note">
+          Practice demo: this form does not send or store information.
+        </p>
+      </aside>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="site-footer">
+      <!-- About Company -->
+      <div class="footer-column">
+        <h2>ShopEase</h2>
+
+        <p>Everyday products. Simple choices.</p>
+      </div>
+
+      <!-- Footer Navigation -->
+      <div class="footer-column">
+        <h3>Explore</h3>
+
+        <nav aria-label="Footer navigation">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#trending">Trending Products</a></li>
+            <li><a href="#men">Men</a></li>
+            <li><a href="#women">Women</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Customer Service -->
+      <div class="footer-column">
+        <h3>Customer Service</h3>
+
+        <ul>
+          <li><a href="#contact">FAQs</a></li>
+          <li><a href="#contact">Shipping Information</a></li>
+          <li><a href="#contact">Returns</a></li>
+          <li><a href="#contact">Privacy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Information -->
+      <address class="footer-column">
+        <h3>Contact</h3>
+
+        <p>
+          Email:
+          <a href="mailto:hello@example.com"> hello@example.com </a>
+        </p>
+
+        <p>
+          Phone:
+          <a href="tel:+910000000000"> +91 00000 00000 </a>
+        </p>
+      </address>
+
+      <p class="copyright">© 2026 ShopEase. Practice Project.</p>
+    </footer>
+  </body>
+</html>
